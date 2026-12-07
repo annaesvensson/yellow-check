@@ -1,6 +1,6 @@
 # Check 1.0.3
 
-Find broken links. Developed by Anna Svensson.
+Find broken links. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -10,7 +10,7 @@ Find broken links. Developed by Anna Svensson.
 
 ## How to find broken links
 
-You can find broken links at the [command line](https://github.com/annaesvensson/yellow-core). It is quite normal for pages to be renamed, files to be removed and some links to no longer work. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php check`, you can optionally add a folder and a location. This will find broken links on your website and show them on screen.
+You can find broken links at the [command line](https://github.com/annaesvensson/yellow-core#how-to-use-the-command-line). It is quite normal for pages to be renamed, files to be removed and some links to no longer work. Open a terminal window. Go to your installation folder, where the file `yellow.php` is. Type `php yellow.php check`, you can optionally add a folder and a location. This will find broken links on your website and show them on screen.
 
 If you don't want that a page is checked, set `Generate: exclude` in the [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page.
 
@@ -41,5 +41,3 @@ Finding broken links at the command line, different locations:
 ## Acknowledgements
 
 This extension uses [curl](https://github.com/curl/curl) by Daniel Stenberg. Thank you for the useful library.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

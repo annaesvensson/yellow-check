@@ -1,6 +1,6 @@
 # Check 1.0.3
 
-Hitta trasiga länkar. Utvecklad av Anna Svensson.
+Hitta trasiga länkar. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
@@ -10,7 +10,7 @@ Hitta trasiga länkar. Utvecklad av Anna Svensson.
 
 ## Hur man hittar trasiga länkar
 
-Du kan hitta trasiga länkar på [kommandoraden](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md). Det är ganska normalt att sidor byter namn, filer tas bort och vissa länkar inte längre fungerar. Öppna ett terminalfönster. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php check`, du kan valfritt ange en mapp och en plats. Detta kommer att hitta trasiga länkar på din webbplats och visa dem på skärmen.
+Du kan hitta trasiga länkar på [kommandoraden](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-använder-kommandoraden). Det är ganska normalt att sidor byter namn, filer tas bort och vissa länkar inte längre fungerar. Öppna ett terminalfönster. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php check`, du kan valfritt ange en mapp och en plats. Detta kommer att hitta trasiga länkar på din webbplats och visa dem på skärmen.
 
 Om du inte vill att en sida ska granskas, ställ in `Generate: exclude` i [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page) högst upp på en sida.
 
@@ -41,5 +41,3 @@ Hitta trasiga länkar på kommandoraden, olika platser:
 ## Tack
 
 Detta tillägg använder [curl](https://github.com/curl/curl) av Daniel Stenberg. Tack för det användbara biblioteket.
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
