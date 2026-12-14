@@ -36,7 +36,7 @@ Hitta trasiga länkar på kommandoraden, olika platser:
 
 `php yellow.php check public /wiki/`  
 `php yellow.php check public /blog/`  
-`php yellow.php check public /help/how-to-make-a-small-website`  
+`php yellow.php check public /feed.xml`  
 
 ## Tack
 

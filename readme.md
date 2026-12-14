@@ -36,7 +36,7 @@ Finding broken links at the command line, different locations:
 
 `php yellow.php check public /wiki/`  
 `php yellow.php check public /blog/`  
-`php yellow.php check public /help/how-to-make-a-small-website`  
+`php yellow.php check public /feed.xml`  
 
 ## Acknowledgements
 

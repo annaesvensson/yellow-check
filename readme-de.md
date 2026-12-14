@@ -36,7 +36,7 @@ Defekte Links in der Befehlszeile finden, unterschiedliche Orte:
 
 `php yellow.php check public /wiki/`  
 `php yellow.php check public /blog/`  
-`php yellow.php check public /help/how-to-make-a-small-website`  
+`php yellow.php check public /feed.xml`  
 
 ## Danksagung
 
