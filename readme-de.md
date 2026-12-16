@@ -10,7 +10,7 @@ Defekte Links finden. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 ## Wie man defekte Links findet
 
-Du kannst defekte Links in der [Befehlszeile](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-die-befehlszeile-benutzt) finden. Es ist ganz normal dass Seiten umbenannt werden, Dateien entfernt werden und manche Links nicht mehr funktionieren. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php check`, du kannst wahlweise ein Verzeichnis und einen Ort angeben. Das findet defekte Links auf deiner Webseite und zeigt sie auf dem Bildschirm an.
+Du kannst defekte Links in der [Befehlszeile](https://github.com/annaesvensson/yellow-install/tree/main/readme-de.md#wie-man-die-befehlszeile-benutzt) finden. Es ist ganz normal dass Seiten umbenannt werden, Dateien entfernt werden und manche Links nicht mehr funktionieren. Öffne ein Terminalfenster. Gehe ins Installations-Verzeichnis, dort wo sich die Datei `yellow.php` befindet. Gib ein `php yellow.php check`, du kannst wahlweise ein Verzeichnis und einen Ort angeben. Das findet defekte Links auf deiner Webseite und zeigt sie auf dem Bildschirm an.
 
 Falls du nicht willst dass eine Seite überprüft wird, kannst du `Generate: exclude` in den [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ganz oben auf einer Seite festlegen.
 
